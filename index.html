@@ -48,41 +48,41 @@
 
             <div class="c3">
                 <div class="g1">Entre em contato</div>
-                <form action="mailto:someone@example.com" method="post">
+                <form id="enviar-mail" method="post">
                     <div class="g2">nome</div>
                     <div class="g3">
                         <label for="nome"></label>
-                        <input type="text" id="nome" name="{username}">
+                        <input type="text" id="nome" name="username">
                     </div>
 
                     <div class="g4">Email</div>
                     <div class="g5">
                         <label for="Email"></label>
-                        <input type="email" id="Email" name="{usermail}" placeholder="voce.exemplo@gmail.com" required>
+                        <input type="email" id="Email" name="usermail" placeholder="voce.exemplo@gmail.com" required>
                     </div>
 
                     <div class="g6">Produto</div>
                     <div class="g7">
                         <label for="produto"></label>
-                        <select id="produto" name="{product}">
-                            <option value="opt1" selected>teclado sem fio</option>
+                        <select id="produto" name="product">
+                            <option value="teclado sem fio" selected>teclado sem fio</option>
                         </select>
                     </div>
 
                     <div class="g8">Quantidade</div>
                     <div class="g9">
                         <label for="Quantidade"></label>
-                        <input type="number" id="Quantidade" name="{amount}" placeholder="1">
+                        <input type="number" id="Quantidade" name="amount" placeholder="1">
                     </div>
 
                     <div class="g10">Mensagem</div>
                     <div class="g11">
                         <label for="Mensagem"></label>
-                        <textarea id="Mensagem" name="{userfeedback}" rows="4" cols="75" placeholder="escreva sua duvida sobre este produto"></textarea>
+                        <textarea id="Mensagem" name="userfeedback" rows="4" cols="75" placeholder="escreva sua duvida sobre este produto"></textarea>
                     </div>
 
                     <div class="g12">
-                        <input type="checkbox" id="novidades" name="{checkboxenabled}">
+                        <input type="checkbox" id="novidades" name="checkboxenabled">
                         <label for="novidades"></label>
                     </div>
 
@@ -104,6 +104,8 @@
         </div>
     </div>
 
+    <!-- ////////////////////// ESSE SCRIPT FAZ APARECER O FORMULARIO /////////////////////////-->
+
     <script>
         const revel = document.getElementById('revel');
         const hiddenSections = document.getElementById('hiddenSections');
@@ -116,5 +118,25 @@
             }
         });
     </script>
+
+    <!-- ////////////////////// ESSE SCRIPT FAZ O EMAIL /////////////////////////-->
+
+    <script src="https://jsdelivr.net"></script>
+  
+    <script>
+        emailjs.init("IlgPTd1XECQ1gsjA6");
+
+        document.getElementById("enviar-mail").addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        emailjs.sendForm("service_z9o6tug", "template_bwl0pwr", this)
+            .then(function() {
+            alert("E-mail enviado o algo así");
+            }, function(erro) {
+            alert("erro: " + JSON.stringify(erro));
+            });
+        });
+    </script>
+
 </body>
 </html>

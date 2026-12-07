@@ -48,51 +48,52 @@
 
             <div class="c3">
                 <div class="g1">Entre em contato</div>
+                <form action="mailto:someone@example.com" method="post">
+                    <div class="g2">nome</div>
+                    <div class="g3">
+                        <label for="nome"></label>
+                        <input type="text" id="nome" name="{username}">
+                    </div>
 
-                <div class="g2">nome</div>
-                <div class="g3">
-                    <label for="nome"></label>
-                    <input type="text" id="nome" name="nome">
-                </div>
+                    <div class="g4">Email</div>
+                    <div class="g5">
+                        <label for="Email"></label>
+                        <input type="email" id="Email" name="{usermail}" placeholder="voce.exemplo@gmail.com" required>
+                    </div>
 
-                <div class="g4">Email</div>
-                <div class="g5">
-                    <label for="Email"></label>
-                    <input type="email" id="Email" name="email">
-                </div>
+                    <div class="g6">Produto</div>
+                    <div class="g7">
+                        <label for="produto"></label>
+                        <select id="produto" name="{product}">
+                            <option value="opt1" selected>teclado sem fio</option>
+                        </select>
+                    </div>
 
-                <div class="g6">Produto</div>
-                <div class="g7">
-                    <label for="produto"></label>
-                    <select id="produto" name="produto">
-                        <option value="opt1" selected>teclado sem fio</option>
-                    </select>
-                </div>
+                    <div class="g8">Quantidade</div>
+                    <div class="g9">
+                        <label for="Quantidade"></label>
+                        <input type="number" id="Quantidade" name="{amount}" placeholder="1">
+                    </div>
 
-                <div class="g8">Quantidade</div>
-                <div class="g9">
-                    <label for="Quantidade"></label>
-                    <input type="number" id="Quantidade" name="quantidade" placeholder="1">
-                </div>
+                    <div class="g10">Mensagem</div>
+                    <div class="g11">
+                        <label for="Mensagem"></label>
+                        <textarea id="Mensagem" name="{userfeedback}" rows="4" cols="75" placeholder="escreva sua duvida sobre este produto"></textarea>
+                    </div>
 
-                <div class="g10">Mensagem</div>
-                <div class="g11">
-                    <label for="Mensagem"></label>
-                    <textarea id="Mensagem" name="mensagem" rows="4" cols="75" placeholder="escreva sua duvida sobre este produto"></textarea>
-                </div>
+                    <div class="g12">
+                        <input type="checkbox" id="novidades" name="{checkboxenabled}">
+                        <label for="novidades"></label>
+                    </div>
 
-                <div class="g12">
-                    <input type="checkbox" id="novidades" name="novidades">
-                    <label for="novidades"></label>
-                </div>
+                    <div class="g13">
+                        <div class="sasa">quero receber novidades</div>
+                    </div>
 
-                <div class="g13">
-                    <div class="sasa">quero receber novidades</div>
-                </div>
+                    <div class="inv"></div>
 
-                <div class="inv"></div>
-
-                <button type="button" class="g14">enviar Mensagem</button>
+                    <button type="submit" class="g14">enviar Mensagem</button>
+                </form>
             </div>
         </div>
 
